@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: "segoe UI", sans-serif;
+  background-color: #000; /* solid black */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  min-height: 100vh;
+  overflow: hidden;
+  overflow-y: auto;
+}
+#loader {
+  text-align: center;
+  display: block;
+  opacity: 1;
+  transition: opacity 0.5s ease-out;
+}
+#loader.hide {
+  opacity: 0;
+}
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #fff;
+  border-top: 3px solid #0072ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-right: 8px;
+  vertical-align: middle;
+  display: inline-block;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#content {
+  display: none;
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+#content.show {
+  display: block;
+  opacity: 1;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#emailSection {
+  text-align: center;
+  margin-top: 30px;
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+
+#emailSection.show {
+  opacity: 1;
+  transition-delay: 0.3s;
+}
+
+#emailSection input[type="email"] {
+  padding: 12px;
+  width: 250px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+#emailSection button[type="submit"] {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #ff6f61, #ff8a65);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#emailSection button[type="submit"]:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+}
+.hidden {
+  display: none;
+}
+#errorMessage {
+  color: red;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.hide {
+  display: none !important;
+}
+input:focus, button:focus{
+  outline: 2px solid #00c6ff;
+  outline-offset: 2px;
+}
+#emailSection h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}

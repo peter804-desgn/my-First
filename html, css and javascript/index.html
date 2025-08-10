@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>Loading...</p>
+  </div>
+
+    <div id="content" style="display:none">
+      <div class="container">Welcome to your dashboard! </div>
+      <button type="button">Explore</button>
+    </div>
+
+ 
+  <section id="emailSection" style="display:none;">
+    <h2>Welcome aboard! 😎</h2>
+    <p>Please enter your email to continue:</p>
+
+
+   
+    <form id="emailForm">
+      <input type="email"  id="emailInput" placeholder="you@example.com"  aria-label="Email address"required>
+      <input type="password" id="passwordInput" placeholder="Enter password" aria-label="Password" required>
+
+      <button type="submit">
+      <span class="spinner hide"></span>
+      <span class="btn-text">Continue</span>
+    </button>
+   
+         </form>
+    <p id="errorMessage" aria-live="polite"></p>  <!--Add this for error feedback-->
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
